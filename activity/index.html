@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111d"><meta name="description" content="Interactive, code-rendered GitHub contribution activity for Protik Biswas.">
+<title>GitHub Activity — Protik Biswas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07111d;--panel:#0b1927;--line:#183248;--text:#eaf7ff;--muted:#8ca5b8;--teal:#55e2cd;--cyan:#7dd3fc;--green:#7bf0c4}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);font-family:Manrope,system-ui,sans-serif;background:radial-gradient(ellipse at 12% 0%,#103244,transparent 34rem),radial-gradient(ellipse at 92% 16%,#122c42,transparent 32rem),var(--bg);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:22rem;height:22rem;border-radius:50%;filter:blur(90px);opacity:.13;pointer-events:none;z-index:0;animation:drift 12s ease-in-out infinite alternate}body:before{background:#27c9b2;top:25%;left:-13rem}body:after{background:#328bd0;right:-15rem;bottom:0;animation-delay:-6s}@keyframes drift{to{transform:translate(3rem,-2rem) scale(1.12);opacity:.2}}
+.wrap{position:relative;z-index:1;width:min(1160px,calc(100% - 36px));margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid #163044}
+a{color:inherit;text-decoration:none}.brand,.toplink{font:500 12px "DM Mono",monospace;letter-spacing:.08em}.brand span{color:var(--teal)}.toplinks{display:flex;gap:24px}.toplink{color:var(--muted);transition:color .2s}.toplink:hover{color:var(--teal)}
+main{padding:68px 0 44px}.eyebrow,.mono{font:500 11px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase}.eyebrow{color:var(--teal);display:flex;align-items:center;gap:10px}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green);animation:blink 1.8s ease-in-out infinite}@keyframes blink{50%{opacity:.35;transform:scale(.7)}}
+h1{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0 14px}.lead{max-width:720px;color:#afc3d2;font-size:clamp(1rem,2vw,1.16rem);line-height:1.7;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:38px 0 18px}.stat{background:linear-gradient(145deg,#112638f2,#081725f2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;position:relative;overflow:hidden;animation:rise .7s both}.stat:nth-child(2){animation-delay:.1s}.stat:nth-child(3){animation-delay:.2s}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.stat-label{font:500 10px "DM Mono",monospace;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}.stat-value{font-size:clamp(1.6rem,4vw,2.5rem);font-weight:800;letter-spacing:-.05em;margin-top:8px;color:var(--teal)}.stat:nth-child(2) .stat-value{color:var(--cyan)}.stat:nth-child(3) .stat-value{color:var(--green)}
+.card{border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#0b1927f5,#07131ff7);box-shadow:0 24px 90px #0004;overflow:hidden;animation:rise .8s .2s both}.card-head{padding:22px 26px 18px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start;border-bottom:1px solid #173044}.kicker{font:500 10px "DM Mono",monospace;color:var(--teal);letter-spacing:.19em;text-transform:uppercase}.note{color:var(--muted);font:12px "DM Mono",monospace;margin-top:8px}.live{color:#82e8cd;font:500 10px "DM Mono",monospace;white-space:nowrap;display:flex;align-items:center;gap:8px}
+canvas{display:block;width:100%;height:auto;padding:8px}.detail{min-height:38px;padding:2px 26px 20px;color:var(--muted);font:11px "DM Mono",monospace}.footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 42px;color:#71899b;font:11px "DM Mono",monospace}.footer a{color:var(--teal)}@media(max-width:700px){main{padding-top:46px}.stats{gap:8px}.stat{padding:14px 10px}.stat-label{font-size:8px;letter-spacing:.07em}.card-head{padding:16px}.footer{flex-direction:column}.toplinks{gap:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><div class="wrap">
+<header><a class="brand" href="https://pkhunter47.github.io/"><span>PB</span> / PORTFOLIO</a><nav class="toplinks"><a class="toplink" href="https://github.com/pkhunter47">GITHUB ↗</a><a class="toplink" href="https://pkhunter47.github.io/">PORTFOLIO ↗</a></nav></header>
+<main><div class="eyebrow"><span class="pulse"></span> Public GitHub activity · live dashboard</div><h1>Consistency, in motion.</h1>
+<p class="lead">A code-rendered view of my public contribution rhythm. Each square represents a day; the animation follows the calendar and weekly pace.</p>
+<section class="stats" aria-label="Contribution summary"><article class="stat"><div class="stat-label">Contributions · last 12 months</div><div class="stat-value" id="total">—</div></article><article class="stat"><div class="stat-label">Active days</div><div class="stat-value" id="active">—</div></article><article class="stat"><div class="stat-label">Longest streak</div><div class="stat-value" id="streak">—</div></article></section>
+<section class="card"><div class="card-head"><div><div class="kicker">Contribution calendar · 12 months</div><div class="note" id="updated">Loading public activity data…</div></div><div class="live"><span class="pulse"></span> CANVAS ANIMATION</div></div><canvas id="activity" width="1440" height="410" aria-label="Animated public contribution heatmap and weekly activity chart"></canvas><div class="detail" id="detail" aria-live="polite">Move over a square to inspect that day.</div></section></main>
+<footer class="footer"><span>Public contribution data · refreshed daily</span><span><a href="https://github.com/pkhunter47/pkhunter47">View the source</a> · HTML, CSS, JavaScript Canvas, Python</span></footer></div>
+<script>
+"use strict";
+const DATA_URL="https://raw.githubusercontent.com/pkhunter47/pkhunter47/main/research-activity-data.json?v=20261213";
+const canvas=document.getElementById("activity"),ctx=canvas.getContext("2d"),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const W=canvas.width,H=canvas.height,cell=14,gap=6,step=cell+gap,gx=54,gy=112,gw=53*step-gap;
+let data=null,hover=-1,start=performance.now(),raf=0;
+function rr(x,y,w,h,r,fill,stroke){ctx.beginPath();ctx.roundRect(x,y,w,h,r);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function rgb(s){return [parseInt(s.slice(1,3),16),parseInt(s.slice(3,5),16),parseInt(s.slice(5,7),16)]}
+function mix(a,b,t){let x=rgb(a),y=rgb(b);return "rgb("+x.map((v,i)=>Math.round(v*(1-t)+y[i]*t)).join(",")+")"}
+function lvl(n){return n===0?0:n<=2?1:n<=5?2:n<=9?3:4}
+function draw(now){
+ if(!data)return;let t=(now-start)/1000,pal=["#111c2b","#17443f","#17796a","#25b89d","#75f0d0"];ctx.clearRect(0,0,W,H);
+ let bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#0b1927");bg.addColorStop(1,"#081522");rr(10,10,W-20,H-20,18,bg,"#183248");
+ let months=new Set();
+ data.days.forEach((d,i)=>{let dt=new Date(d.date+"T12:00:00Z"),col=Math.floor(i/7),row=i%7,x=gx+col*step,y=gy+row*step;
+ if(dt.getUTCDate()<=7){let key=dt.getUTCFullYear()+"-"+dt.getUTCMonth();if(!months.has(key)){months.add(key);ctx.fillStyle="#71899a";ctx.font="500 10px 'DM Mono',monospace";ctx.fillText(dt.toLocaleString("en",{month:"short",timeZone:"UTC"}).toUpperCase(),x,98)}}
+ let c=pal[lvl(d.count)];if(d.count)c=mix(c,pal[4],.12+.3*((Math.sin(t*2.5-col*.42-row*.3)+1)/2));if(i===hover){ctx.shadowColor=pal[4];ctx.shadowBlur=18}rr(x,y,cell,cell,4,c);ctx.shadowBlur=0
+ });
+ let sx=gx-120+(t%7)/7*(gw+240),beam=ctx.createLinearGradient(sx-62,0,sx+62,0);beam.addColorStop(0,"rgba(85,226,205,0)");beam.addColorStop(.5,"rgba(85,226,205,.16)");beam.addColorStop(1,"rgba(85,226,205,0)");ctx.fillStyle=beam;ctx.fillRect(gx,gy-3,gw,7*step-gap+6);
+ let ax=1170,ay=126,aw=210,ah=175,weeks=data.weeklyContributions||[],peak=Math.max(1,...weeks);ctx.fillStyle="#a7bac9";ctx.font="700 10px 'DM Mono',monospace";ctx.fillText("WEEKLY PACE",ax,95);ctx.strokeStyle="#183248";ctx.beginPath();ctx.moveTo(ax,ay+ah);ctx.lineTo(ax+aw,ay+ah);ctx.stroke();
+ let pts=weeks.map((v,i)=>[ax+i*aw/Math.max(1,weeks.length-1),ay+ah-v/peak*(ah-8)]);ctx.beginPath();pts.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.strokeStyle="#55e2cd";ctx.lineWidth=2.5;ctx.lineJoin="round";ctx.stroke();
+ if(pts.length>1){let pos=t%5/5*(pts.length-1),a=Math.floor(pos),b=Math.min(a+1,pts.length-1),f=pos-a,x=pts[a][0]*(1-f)+pts[b][0]*f,y=pts[a][1]*(1-f)+pts[b][1]*f;ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle="#55e2cd";ctx.shadowColor="#55e2cd";ctx.shadowBlur=18;ctx.fill();ctx.shadowBlur=0}
+ ctx.fillStyle="#71899a";ctx.font="10px 'DM Mono',monospace";ctx.fillText("weekly contributions · peak "+peak,ax,ay+ah+22);ctx.fillText("LESS",gx,344);pal.forEach((c,i)=>rr(gx+52+i*20,336,14,14,4,c));ctx.fillText("MORE",gx+166,344);ctx.fillText("Hover over a square for its exact public count",gx,382);
+ if(!reduce)raf=requestAnimationFrame(draw)
+}
+canvas.addEventListener("pointermove",e=>{if(!data)return;let r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*W/r.width,y=(e.clientY-r.top)*H/r.height,col=Math.floor((x-gx)/step),row=Math.floor((y-gy)/step),i=col*7+row;
+ if(col>=0&&col<53&&row>=0&&row<7&&data.days[i]){hover=i;let d=data.days[i],date=new Date(d.date+"T12:00:00Z");document.getElementById("detail").textContent=date.toLocaleDateString("en",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})+" · "+d.count+" public contribution"+(d.count===1?"":"s")}
+ else{hover=-1;document.getElementById("detail").textContent="Move over a square to inspect that day."}if(reduce)draw(performance.now())});
+canvas.addEventListener("pointerleave",()=>{hover=-1;if(reduce)draw(performance.now())});
+fetch(DATA_URL,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Activity data is temporarily unavailable");return r.json()}).then(d=>{data=d;document.getElementById("total").textContent=Number(d.totalContributions).toLocaleString();document.getElementById("active").textContent=Number(d.activeDays).toLocaleString();document.getElementById("streak").textContent=d.longestStreak+" days";document.getElementById("updated").textContent="Updated "+new Date(d.generatedAt).toLocaleString("en",{dateStyle:"medium",timeStyle:"short"})+" · hover a square for details";draw(performance.now());if(!reduce)raf=requestAnimationFrame(draw)}).catch(e=>{document.getElementById("updated").textContent=e.message;document.getElementById("detail").textContent="Reload in a moment to try the live public-data feed."});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)cancelAnimationFrame(raf);else if(data&&!reduce){start=performance.now();raf=requestAnimationFrame(draw)}});
+</script></body></html>
